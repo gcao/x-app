@@ -1,0 +1,7 @@
+(import get from "index" ^pkg "x/http")
+(import enqueue size from "index" ^pkg "x/message-queue")
+
+(fn run []
+  (enqueue (get "https://example.com"))
+  (size)
+)

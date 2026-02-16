@@ -1,0 +1,7 @@
+^name "x/app"
+^version "0.1.0"
+^dependencies [
+  ($dep "x/core" "^1.0.0" ^path "../x-core")
+  ($dep "x/http" "^1.4.0" ^path "../x-http")
+  ($dep "x/message-queue" "^1.0.0" ^path "../x-message-queue")
+]
